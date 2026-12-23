@@ -1,0 +1,5 @@
+*.bin
+*.npy
+.ipynb_checkpoints/
+captures/
+captures_rapport.zip
